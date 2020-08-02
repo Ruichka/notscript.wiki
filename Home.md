@@ -2,4 +2,4 @@
 NotScript is a OWOT library allowing to interact with world via user client & help making scripts for OWOT.
 
 Methods:
-* printText() - Prints text at requested position
+* [printText()](https://github.com/Ruichka/notscript/wiki/printText()) - Prints text at requested position
